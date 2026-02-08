@@ -49,3 +49,21 @@ npm i express
 npm i nodemon --save-dev
 
 npm run dev
+
+npm i mongoose
+
+mongodb+srv://advaitsreekumar:<db_password>@cluster0.sqitt49.mongodb.net/?appName=Cluster0
+
+
+
+mongodb+srv://advaitsreekumar:<advish_01>@cluster0.sqitt49.mongodb.net/?appName=Cluster0
+
+npm i dotenv
+
+
+## MVC architecture
+        >> M: Model (structure of our MongoDb)
+        >> V: View (Frontend)
+        >> C: Controller (Brain/Logic of a route)
+
+## DTO(Data Transfer Object)

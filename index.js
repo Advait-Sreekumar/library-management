@@ -1,12 +1,22 @@
 const express=require("express");
-const {users}=require("./data/users.json")
+// const {users}=require("./data/users.json")
+const dotenv= require("dotenv")
+
+
+
+
+//import database connection
+const DbConnection = require('./dataBaseConnection.js')
 
 const userRoutes=require('./routes/users.js')
 const booksRoutes=require('./routes/books.js')
 
 
+dotenv.config();
+
 const app=express();
 
+DbConnection();
 const PORT=8081;
 app.use(express.json());
 
